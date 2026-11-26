@@ -6,21 +6,38 @@
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",
-    "dist:mac": "electron-builder --mac dmg --universal"
+    "dist:mac": "npm run icon && electron-builder --mac dmg --universal --publish never",
+    "icon": "node -e \"const {Resvg}=require('@resvg/resvg-js');const fs=require('fs');const png=new Resvg(fs.readFileSync('build/crest.svg'),{fitTo:{mode:'width',value:1024}}).render().asPng();fs.writeFileSync('build/icon.png',png);console.log('icon.png',png.length)\""
   },
   "devDependencies": {
     "electron": "^33.0.0",
-    "electron-builder": "^25.1.8"
+    "electron-builder": "^25.1.8",
+    "@resvg/resvg-js": "^2.6.2"
   },
   "build": {
     "appId": "edu.yuchen.campus",
     "productName": "昱辰大学",
-    "files": ["src/**/*", "package.json"],
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
     "mac": {
       "category": "public.app-category.education",
-      "target": [{"target": "dmg", "arch": ["universal"]}],
-      "identity": null
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
+      ],
+      "identity": null,
+      "icon": "build/icon.png"
     },
-    "dmg": {"title": "昱辰大学"}
-  }
+    "dmg": {
+      "title": "昱辰大学"
+    },
+    "publish": null
+  },
+  "author": "昱辰大学"
 }

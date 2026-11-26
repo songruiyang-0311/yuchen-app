@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 200 200"><path id="crest-tc" d="M100,100 m-72,0 a72,72 0 1,1 144,0"/><path id="crest-bc" d="M100,100 m-80,0 a80,80 0 0,0 160,0"/>
+      <circle cx="100" cy="100" r="96" fill="#fff"/><circle cx="100" cy="100" r="92" fill="none" stroke="#0b3a6e" stroke-width="4"/>
+      <circle cx="100" cy="100" r="62" fill="none" stroke="#0b3a6e" stroke-width="2"/>
+      <text font-size="15" font-weight="bold" fill="#0b3a6e" letter-spacing="3"><textPath href="#crest-tc" startOffset="50%" text-anchor="middle">YUCHEN UNIVERSITY</textPath></text>
+      <text font-size="18" font-weight="bold" fill="#0b3a6e" letter-spacing="8"><textPath href="#crest-bc" startOffset="50%" text-anchor="middle">昱 辰 大 学</textPath></text>
+      <circle cx="28" cy="100" r="3" fill="#c9a24a"/><circle cx="172" cy="100" r="3" fill="#c9a24a"/>
+      <circle cx="100" cy="92" r="18" fill="#c9a24a"/>
+      <g stroke="#c9a24a" stroke-width="2.5"><line x1="100" y1="62" x2="100" y2="68"/><line x1="78" y1="70" x2="82" y2="75"/><line x1="122" y1="70" x2="118" y2="75"/><line x1="68" y1="88" x2="74" y2="89"/><line x1="132" y1="88" x2="126" y2="89"/></g>
+      <polygon points="100,46 102,52 108,52 103,55 105,61 100,57 95,61 97,55 92,52 98,52" fill="#0b3a6e"/>
+      <path d="M62,118 Q100,104 100,122 Q100,104 138,118 L138,132 Q100,118 100,136 Q100,118 62,132 Z" fill="#0b3a6e"/>
+      <g fill="none" stroke="#c9a24a" stroke-width="2"><path d="M50,130 Q46,100 62,72"/><path d="M150,130 Q154,100 138,72"/></g>
+      <g fill="#c9a24a"><ellipse cx="50" cy="118" rx="3" ry="6"/><ellipse cx="51" cy="104" rx="3" ry="6"/><ellipse cx="55" cy="90" rx="3" ry="6"/><ellipse cx="150" cy="118" rx="3" ry="6"/><ellipse cx="149" cy="104" rx="3" ry="6"/><ellipse cx="145" cy="90" rx="3" ry="6"/></g>
+      <text x="100" y="155" font-size="13" text-anchor="middle" fill="#0b3a6e" font-weight="bold">1926</text></svg>
