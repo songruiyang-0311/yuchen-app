@@ -1,0 +1,26 @@
+{
+  "name": "yuchen-university",
+  "productName": "昱辰大学",
+  "version": "1.0.0",
+  "description": "昱辰大学校园 App（虚构）",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:mac": "electron-builder --mac dmg --universal"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "edu.yuchen.campus",
+    "productName": "昱辰大学",
+    "files": ["src/**/*", "package.json"],
+    "mac": {
+      "category": "public.app-category.education",
+      "target": [{"target": "dmg", "arch": ["universal"]}],
+      "identity": null
+    },
+    "dmg": {"title": "昱辰大学"}
+  }
+}

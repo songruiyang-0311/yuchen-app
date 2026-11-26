@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>昱辰大学</title>
+<style>
+:root{--brand:#7a1f2b;--brand2:#a8323f;--bg:#f6f3ef;--card:#fff;--ink:#222;--muted:#777}
+*{box-sizing:border-box}html,body{margin:0;height:100%;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+.app{display:flex;height:100vh}
+.side{width:200px;background:var(--brand);color:#fff;display:flex;flex-direction:column;padding:38px 0 16px;-webkit-app-region:drag}
+.side h1{font-size:20px;margin:0 20px 24px;letter-spacing:4px}
+.side button{-webkit-app-region:no-drag;background:none;border:0;color:#f3dede;text-align:left;font-size:15px;padding:12px 22px;cursor:pointer}
+.side button.on,.side button:hover{background:rgba(255,255,255,.14);color:#fff}
+.side .foot{margin-top:auto;font-size:11px;opacity:.6;padding:0 20px}
+main{flex:1;overflow:auto}
+.view{display:none;height:100%}.view.on{display:block}
+#home iframe{border:0;width:100%;height:100%}
+.pad{padding:28px 32px}
+h2{margin:0 0 16px;color:var(--brand)}
+.tt{width:100%;border-collapse:collapse;background:var(--card);table-layout:fixed}
+.tt th,.tt td{border:1px solid #e6dfd8;padding:6px;font-size:12px;vertical-align:top;height:64px}
+.tt th{background:#efe7df;height:auto}
+.c{background:#fbeeee;border-left:3px solid var(--brand2);border-radius:4px;padding:4px 6px}
+.c b{display:block;font-size:13px}.c span{color:var(--muted)}
+.btn{background:var(--brand);color:#fff;border:0;border-radius:6px;padding:8px 16px;cursor:pointer;font-size:14px}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+.bal{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-radius:14px;padding:24px;max-width:460px}
+.bal .n{font-size:38px;font-weight:700;margin:8px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+input,select{padding:8px;border:1px solid #ccc;border-radius:6px;font-size:14px}
+.log{background:var(--card);border-radius:10px;max-width:640px}
+.log div{display:flex;justify-content:space-between;padding:10px 14px;border-bottom:1px solid #eee;font-size:14px}
+.plus{color:#1a7f37}.minus{color:#b42318}
+.note{color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div class="app">
+ <nav class="side">
+  <h1>昱辰大学</h1>
+  <button data-v="home" class="on">🏛 学校首页</button>
+  <button data-v="timetable">📅 我的课表</button>
+  <button data-v="card">💳 校园卡</button>
+  <div class="foot">虚构校园 App · 仅供娱乐</div>
+ </nav>
+ <main>
+  <section id="home" class="view on"><iframe src="../site/index.html"></iframe></section>
+  <section id="timetable" class="view"><div class="pad">
+   <h2>我的课表 <span class="note">（虚拟数据，首次打开随机生成）</span></h2>
+   <div class="row"><button class="btn ghost" id="regen">重新随机生成</button></div>
+   <table class="tt" id="tt"></table>
+  </div></section>
+  <section id="card" class="view"><div class="pad">
+   <h2>校园卡 <span class="note">（虚拟余额，不涉及真实支付）</span></h2>
+   <div class="bal"><div>当前余额</div><div class="n" id="bal"></div><div class="note" style="color:#f3dede">卡号 YC-<span id="cardno"></span></div></div>
+   <div class="row">
+    <input id="amt" type="number" min="1" placeholder="金额 (USD)">
+    <button class="btn" id="topup">充值</button>
+    <select id="shop"><option>第一食堂</option><option>第二食堂</option><option>校园超市</option><option>图书馆打印</option><option>浴室热水</option><option>咖啡厅</option></select>
+    <button class="btn ghost" id="spend">消费</button>
+    <button class="btn ghost" id="reset">重置为 $20,000</button>
+   </div>
+   <h3>交易记录</h3>
+   <div class="log" id="log"></div>
+  </div></section>
+ </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
