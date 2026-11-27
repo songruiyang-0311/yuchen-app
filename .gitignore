@@ -5,3 +5,5 @@ out/
 Thumbs.db
 *.log
 dist-download/
+backup_before_update_*/
+yuchen_university_updated.zip

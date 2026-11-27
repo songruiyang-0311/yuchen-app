@@ -1,7 +1,7 @@
 {
   "name": "yuchen-university",
   "productName": "昱辰大学",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "昱辰大学校园 App（虚构）",
   "main": "src/main.js",
   "scripts": {
